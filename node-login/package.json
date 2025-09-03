@@ -1,0 +1,20 @@
+{
+  "name": "node-login-backend",
+  "version": "1.0.0",
+  "description": "Simple login backend for didactic game - Sprint 1",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "bcrypt": "^5.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["express", "login", "authentication", "didactic-game"],
+  "author": "Game Development Team",
+  "license": "MIT"
+}
